@@ -27,10 +27,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（15 篇，最新在前）
+## 目录（16 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2026-12-23 | [Claude 5.6 上手：双倍额度怎么用最划算](https://aibabychang.com/blog/claude-56-holiday) | Claude 新出的 Opus 5.6、Sonnet 5.6，加上限时双倍额度，怎么用才不浪费。 |
 | 2026-12-22 | [Orca 上手：一个人带三个 AI 同时写代码](https://aibabychang.com/blog/orca-agent-ide) | 开源免费的 Orca，让 Claude Code、Codex 这些 AI 同时干活，互不打架。 |
 | 2026-12-21 | [换 AI 不丢记忆：三大 AI 搬家教程](https://aibabychang.com/blog/ai-memory-move) | 把你在 ChatGPT、Claude、Gemini 里攒下的记忆和聊天记录，搬到另一家。 |
 | 2026-12-19 | [Claude 免费听写：任意应用说话就能打字](https://aibabychang.com/blog/claude-quick-write) | Claude 桌面版 12 月 17 日上线的 quick write（快写），按住一个键说话，字就打在你光标所在的地方。 |
