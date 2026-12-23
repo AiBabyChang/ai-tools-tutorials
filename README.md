@@ -4,6 +4,29 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 完整图文版在 **[畅充Ai 教程中心](https://aibabychang.com/blog?cat=ai)**，这里是按时间排列的目录，新文章发布后自动更新。
 
+> 🔥 **需要开通 ChatGPT Plus / Pro？** 支付宝直接付 → **[aibabychang.com](https://aibabychang.com/)** · 客服微信 `jzzq258`（[扫码添加](#-客服微信jzzq258)）
+
+## 💳 ChatGPT 会员开通 · 支付宝付款
+
+国内信用卡、支付宝付不了 ChatGPT 会员？在 **[畅充Ai](https://aibabychang.com/)** 用支付宝或银行卡就能开通，香港公司（Hermit Technology Limited）运营，主理人 Ai.Babychang 真人客服。
+
+| 套餐 | 说明 | 价格 | 下单 |
+|---|---|---|---|
+| **ChatGPT Plus** | 官方 $20 档 · 日常使用够用 | ¥139 | [立即开通 →](https://aibabychang.com/shop/buy/plus) |
+| **ChatGPT Pro 5x** | 官方 $100 档 · 重度用户首选 | ¥750 | [立即开通 →](https://aibabychang.com/shop/buy/pro5x) |
+| **ChatGPT Pro 20x** | 官方 $200 档 · 顶配生产力 | ¥1380 | [立即开通 →](https://aibabychang.com/shop/buy/pro20x) |
+
+- **付款方式**：支付宝扫码 / 银行卡，人民币标价
+- **Plus 自动发货**：付款后自动发兑换码，在 [兑换中心](https://aibabychang.com/redeem) 一键开通，几分钟到账
+- **教程齐全**：[购买教程](https://aibabychang.com/blog?cat=buy) · [支付宝付款指南](https://aibabychang.com/blog/alipay-payment-guide) · [常见问题](https://aibabychang.com/#faq)
+- **售后**：订单有问题直接加客服微信处理
+
+### 📱 客服微信：`jzzq258`
+
+<img src="assets/wechat-qr.png" width="200" alt="客服微信二维码 jzzq258">
+
+微信扫码添加，备注「GitHub」。价格以网站下单页为准。
+
 ## 目录（15 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
@@ -27,7 +50,7 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 ## 关于
 
 - 作者：Ai.Babychang · X [@Thuweni1](https://x.com/Thuweni1)
-- 网站：[aibabychang.com](https://aibabychang.com/)（支持支付宝开通 ChatGPT Plus / Pro 会员）
+- 网站：[aibabychang.com](https://aibabychang.com/)（支付宝开通 ChatGPT Plus / Pro 会员）· 客服微信 `jzzq258`
 - 发现教程有错或已过时，欢迎提 Issue。
 
 > 本目录由网站自动生成，请不要直接修改 README。
