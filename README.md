@@ -1,0 +1,33 @@
+# AI 工具实测教程（中文）
+
+Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么省钱。每篇都是实测整理，配真实截图，大多附一段可以直接复制给 AI 的提示词。
+
+完整图文版在 **[畅充Ai 教程中心](https://aibabychang.com/blog?cat=ai)**，这里是按时间排列的目录，新文章发布后自动更新。
+
+## 目录（15 篇，最新在前）
+
+| 日期 | 教程 | 讲什么 |
+|---|---|---|
+| 2026-12-22 | [Orca 上手：一个人带三个 AI 同时写代码](https://aibabychang.com/blog/orca-agent-ide) | 开源免费的 Orca，让 Claude Code、Codex 这些 AI 同时干活，互不打架。 |
+| 2026-12-21 | [换 AI 不丢记忆：三大 AI 搬家教程](https://aibabychang.com/blog/ai-memory-move) | 把你在 ChatGPT、Claude、Gemini 里攒下的记忆和聊天记录，搬到另一家。 |
+| 2026-12-19 | [Claude 免费听写：任意应用说话就能打字](https://aibabychang.com/blog/claude-quick-write) | Claude 桌面版 12 月 17 日上线的 quick write（快写），按住一个键说话，字就打在你光标所在的地方。 |
+| 2026-12-17 | [Gemini 电脑操作免费了：Mac 上手和避坑](https://aibabychang.com/blog/gemini-mac-computer-use) | Gemini Mac 版的「电脑操作」12 月 16 日起对免费用户开放，它能在后台替你点鼠标、打字、填表。 |
+| 2026-12-15 | [DeepSeek 新 Flash 怎么用最省钱](https://aibabychang.com/blog/deepseek-flash) | DeepSeek 12 月 14 日更新的 Flash-1214，网页、API、Claude Code、Codex、本地运行五种用法，各花多少钱。 |
+| 2026-12-14 | [上下文总爆满？Context Mode 上手避坑](https://aibabychang.com/blog/context-mode) | 免费本地插件 Context Mode，怎么让 Claude Code、Codex 这类编程 AI 少往上下文里塞东西。 |
+| 2026-12-13 | [在自己电脑上免费写歌：ACE Music 上手](https://aibabychang.com/blog/ace-music-local) | 12 月 11 日开源的 AI 写歌模型 ACE Music v1 Flash，怎么装到自己电脑上用。 |
+| 2026-12-11 | [Claude Duet 正式开放：上手与避坑](https://aibabychang.com/blog/claude-duet-guide) | Anthropic 12 月 10 日正式开放的 Claude Duet，到底是什么、谁能用、怎么开、费不费额度。 |
+| 2026-12-03 | [AI 怎么选？编程、写作、调研各用哪个，附鄙视链](https://aibabychang.com/blog/ai-selection-guide) | 2026 年 12 月主流 AI 各自擅长什么、怎么选，以及 AI 鄙视链到底靠不靠谱。 |
+| 2026-12-02 | [Claude 当大脑，指挥 Codex、GLM、Gemini、Grok、Muse 一起干活（附搭建提示词）](https://aibabychang.com/blog/multi-agent-orchestra) | Codex 写后端稳，Gemini 能一口气读完几十万字的文档，Grok 查资料快，GLM 包月便宜量大，Meta 新出的 Muse Code 做页面有一手，C |
+| 2026-11-25 | [小豆上手指南：豆包的个人助理，到底能替你办哪些事](https://aibabychang.com/blog/xiaodou-guide) | 这两天时间线上都在要一个东西：小豆的邀请码。11 月 24 日，豆包把旗下的 AI 个人助理「小豆」放出来公测了。它是一个独立 App，不是豆包里多了个按钮；目 |
+| 2026-11-23 | [Claude Cage 浏览器怎么用？从安装到打开第一个网页，附 AI 配置提示词](https://aibabychang.com/blog/claude-cage-browser) | 第一次打开 Claude Cage，最值得试的是一件小事：让 AI 写一页只有「Cage OK」的网页，然后在 Cage 自己的浏览器里看见它。这个小测试能一次 |
+| 2026-11-21 | [Google 反重力怎么登录？扫码验证图解与 14 个常见问题](https://aibabychang.com/blog/antigravity-login) | 手机已经显示“请返回您的另一台设备”，电脑上的 Antigravity 却还停在 Sign in。这时再扫一遍，往往只会把刚完成的步骤重复一次。先看最后一个成功 |
+| 2026-11-21 | [Google 反重力怎么用？从零完成第一个内容项目](https://aibabychang.com/blog/antigravity-guide) | 请围绕我提供的选题做一份中文内容包，面向第一次接触这个主题的读者。先阅读资料，列出关键事实、来源链接和待核实项；对重要事实寻找一手资料。研究完成后再写正文，区分 |
+| 2026-10-10 | [我把 OpenClaw 接进了微信：保姆级教程（附完整提示词，可直接抄作业）](https://aibabychang.com/blog/openclaw-wechat) | 最近我把 OpenClaw 接入了微信。现在我在微信里发一句话，我那台 7×24 小时泡在云端的 AI 管家就开始干活，干完了直接在微信里向我回话。朋友圈好几个 |
+
+## 关于
+
+- 作者：Ai.Babychang · X [@Thuweni1](https://x.com/Thuweni1)
+- 网站：[aibabychang.com](https://aibabychang.com/)（支持支付宝开通 ChatGPT Plus / Pro 会员）
+- 发现教程有错或已过时，欢迎提 Issue。
+
+> 本目录由网站自动生成，请不要直接修改 README。
