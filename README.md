@@ -17,7 +17,7 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 | **ChatGPT Pro 20x** | 官方 $200 档 · 顶配生产力 | ¥1380 | [立即开通 →](https://aibabychang.com/shop/buy/pro20x) |
 
 - **付款方式**：支付宝扫码 / 银行卡，人民币标价
-- **Plus 自动发货**：付款后自动发兑换码，在 [兑换中心](https://aibabychang.com/redeem) 一键开通，几分钟到账
+- **Plus 自动发货**：付款后自动发兑换码，在本站运营的兑换站提交兑换
 - **教程齐全**：[购买教程](https://aibabychang.com/blog?cat=buy) · [支付宝付款指南](https://aibabychang.com/blog/alipay-payment-guide) · [常见问题](https://aibabychang.com/#faq)
 - **售后**：订单有问题直接加客服微信处理
 
