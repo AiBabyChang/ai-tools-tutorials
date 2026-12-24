@@ -12,9 +12,9 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 | 套餐 | 说明 | 价格 | 下单 |
 |---|---|---|---|
-| **ChatGPT Plus** | 官方 $20 档 · 日常使用够用 | ¥139 | [立即开通 →](https://qivico.com/shop/buy/plus) |
-| **ChatGPT Pro 5x** | 官方 $100 档 · 重度用户首选 | ¥750 | [立即开通 →](https://qivico.com/shop/buy/pro5x) |
-| **ChatGPT Pro 20x** | 官方 $200 档 · 顶配生产力 | ¥1380 | [立即开通 →](https://qivico.com/shop/buy/pro20x) |
+| **GPT Plus** | 官方 $20 档 · 日常使用够用 | ¥139 | [立即开通 →](https://qivico.com/shop/buy/plus) |
+| **GPT Pro10x** | 官方 $100 档 · 重度用户首选 | ¥750 | [立即开通 →](https://qivico.com/shop/buy/pro5x) |
+| **GPT Pro20x** | 官方 $200 档 · 顶配生产力 | ¥1380 | [立即开通 →](https://qivico.com/shop/buy/pro20x) |
 
 - **付款方式**：支付宝扫码 / 银行卡，人民币标价
 - **Plus 自动发货**：付款后自动发兑换码，在本站运营的兑换站提交兑换
