@@ -27,10 +27,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（17 篇，最新在前）
+## 目录（18 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2026-12-25 | [Claude Code /batch 上手：一条命令并行拆 30 个任务，自动开 Worktree 提 PR](https://qivico.com/blog/claude-code-batch) | Claude Code 内置命令 /batch 的工作原理、跟 --worktree / 子 Agent / Agent Teams 的区别，以及动手前必做的  |
 | 2026-12-25 | [混元 Hy4.1 flash 上手：0.5 元百万字，怎么白嫖和接入最划算](https://qivico.com/blog/hunyuan-hy41-flash) | 腾讯混元刚开源的 Hy4.1 flash，支持 100 万字上下文、看图和电脑操作，怎么免费用、怎么接便宜 API、自部署要避什么坑。 |
 | 2026-12-23 | [Claude 5.6 上手：双倍额度怎么用最划算](https://qivico.com/blog/claude-56-holiday) | Claude 新出的 Opus 5.6、Sonnet 5.6，加上限时双倍额度，怎么用才不浪费。 |
 | 2026-12-22 | [Orca 上手：一个人带三个 AI 同时写代码](https://qivico.com/blog/orca-agent-ide) | 开源免费的 Orca，让 Claude Code、Codex 这些 AI 同时干活，互不打架。 |
