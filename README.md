@@ -27,10 +27,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（19 篇，最新在前）
+## 目录（20 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2026-12-28 | [软路由怎么选、怎么配才不踩坑：AI 重度用户的旁路由全指南](https://qivico.com/blog/soft-router-guide) | 软路由到底值不值得上、ARM / x86 / 硬路由怎么选、旁路由 5 步零翻车配置，以及专门针对 Claude / OpenAI 的 3 道防风控防线。 |
 | 2026-12-27 | [Antigravity Apps 实操上手：不用配服务器，一句提示词把全栈应用免费部署上线](https://qivico.com/blog/antigravity-cloud-apps) | Google Antigravity 新开放的 Antigravity Apps 云端部署能力、免费 10 个线上应用的账号条件与硬限制，以及 4 步从对话直接 |
 | 2026-12-25 | [Claude Code /batch 上手：一条命令并行拆 30 个任务，自动开 Worktree 提 PR](https://qivico.com/blog/claude-code-batch) | Claude Code 内置命令 /batch 的工作原理、跟 --worktree / 子 Agent / Agent Teams 的区别，以及动手前必做的  |
 | 2026-12-25 | [混元 Hy4.1 flash 上手：0.5 元百万字，怎么白嫖和接入最划算](https://qivico.com/blog/hunyuan-hy41-flash) | 腾讯混元刚开源的 Hy4.1 flash，支持 100 万字上下文、看图和电脑操作，怎么免费用、怎么接便宜 API、自部署要避什么坑。 |
