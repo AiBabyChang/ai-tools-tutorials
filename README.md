@@ -27,10 +27,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（21 篇，最新在前）
+## 目录（22 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2026-12-29 | [Codex 手机做 iOS 应用实操指南：免装 Xcode，浏览器与 iPhone 实时预览试玩](https://qivico.com/blog/codex-ios-preview) | OpenAI 刚刚开放的 Codex Cloud iPhone / iPad 应用实时预览能力、适用套餐与 SwiftUI 能力边界，以及不用配置 Xcode  |
 | 2026-12-28 | [2027 年用 AI 搞钱与副业实战：24 篇 X 爆帖精选，直接喂给 AI 排年度路线图](https://qivico.com/blog/2027-ai-money-guide) | 精选 2026 年 X 上 24 篇经受过流量检验的中英文搞钱与 AI 变现长文，按 6 条实操赛道重组，并附一段可直接复制的「AI 年度规划提示词」。 怎么用 |
 | 2026-12-28 | [软路由怎么选、怎么配才不踩坑：AI 重度用户的旁路由全指南](https://qivico.com/blog/soft-router-guide) | 软路由到底值不值得上、ARM / x86 / 硬路由怎么选、旁路由 5 步零翻车配置，以及专门针对 Claude / OpenAI 的 3 道防风控防线。 |
 | 2026-12-27 | [Antigravity Apps 实操上手：不用配服务器，一句提示词把全栈应用免费部署上线](https://qivico.com/blog/antigravity-cloud-apps) | Google Antigravity 新开放的 Antigravity Apps 云端部署能力、免费 10 个线上应用的账号条件与硬限制，以及 4 步从对话直接 |
