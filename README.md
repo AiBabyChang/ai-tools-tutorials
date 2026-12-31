@@ -21,6 +21,18 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 - **教程齐全**：[购买教程](https://qivico.com/blog?cat=buy) · [支付宝付款指南](https://qivico.com/blog/alipay-payment-guide) · [常见问题](https://qivico.com/#faq)
 - **售后**：订单有问题直接加客服微信处理
 
+### 📖 ChatGPT 充值与选购必读指南
+
+- [GPT 代充是什么？ChatGPT 3 种充值方式对比](https://qivico.com/blog/gpt-daichong-guide)
+- [国内没有海外信用卡怎么开通 ChatGPT Plus？（支付宝 3 分钟搞定）](https://qivico.com/blog/domestic-chatgpt-plus-no-card)
+- [ChatGPT 绑卡被拒 / 您的银行卡被拒绝怎么办？](https://qivico.com/blog/chatgpt-card-declined-fix)
+- [ChatGPT Pro 10x（原 5x）与 Pro 20x 区别及代充指南](https://qivico.com/blog/chatgpt-pro-10x-20x-guide)
+- [ChatGPT 卡密兑换教程：获取 Session 充值密钥与自助一键开通](https://qivico.com/blog/chatgpt-card-redeem-guide)
+- [ChatGPT Plus / Pro 写代码与 Codex 额度怎么选？](https://qivico.com/blog/chatgpt-codex-quota-guide)
+- [ChatGPT 代充安全吗？为什么不需要账号密码也能开通会员？](https://qivico.com/blog/chatgpt-recharge-safe-check)
+- [美区苹果礼品卡内购 vs ChatGPT 支付宝代充对比](https://qivico.com/blog/apple-gift-card-vs-daichong)
+- [Claude Pro / Max 国内怎么充值？](https://qivico.com/blog/claude-pro-max-recharge-guide) · [Gemini Pro 月卡国内怎么开通？](https://qivico.com/blog/gemini-pro-recharge-guide)
+
 ### 📱 客服微信：`jzzq258`
 
 <img src="assets/wechat-qr.png" width="200" alt="客服微信二维码 jzzq258">
