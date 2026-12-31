@@ -39,10 +39,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（23 篇，最新在前）
+## 目录（24 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2026-12-31 | [Qwen-Image-3.5 上手指南：百轮连续编辑不崩、10 图融合与原生透明出图全流程](https://qivico.com/blog/qwen-image-35) | 阿里最新发布的 Qwen-Image-3.5 生图编辑一体模型核心能力、权威榜单实绩，以及网页免费试玩、API 接入参数与连续多轮修图的完整避坑流程。 |
 | 2026-12-29 | [全网刷屏的「土豆姐」和 pstack 到底是什么？Cursor / Claude Code 告别 AI 垃圾代码上手指南](https://qivico.com/blog/cursor-pstack-poteto) | 最近在 X 上刷屏的「土豆姐」是谁、她开源的 cursor/plugins/pstack 到底是干嘛的，以及如何在 Cursor 和 Claude Code 里 |
 | 2026-12-29 | [Codex 手机做 iOS 应用实操指南：免装 Xcode，浏览器与 iPhone 实时预览试玩](https://qivico.com/blog/codex-ios-preview) | OpenAI 刚刚开放的 Codex Cloud iPhone / iPad 应用实时预览能力、适用套餐与 SwiftUI 能力边界，以及不用配置 Xcode  |
 | 2026-12-28 | [2027 年用 AI 搞钱与副业实战：24 篇 X 爆帖精选，直接喂给 AI 排年度路线图](https://qivico.com/blog/2027-ai-money-guide) | 精选 2026 年 X 上 24 篇经受过流量检验的中英文搞钱与 AI 变现长文，按 6 条实操赛道重组，并附一段可直接复制的「AI 年度规划提示词」。 怎么用 |
