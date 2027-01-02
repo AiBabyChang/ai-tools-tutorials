@@ -39,10 +39,11 @@ Claude、ChatGPT、Gemini、DeepSeek 等 AI 工具怎么用、怎么选、怎么
 
 微信扫码添加，备注「GitHub」。价格以网站下单页为准。
 
-## 目录（24 篇，最新在前）
+## 目录（25 篇，最新在前）
 
 | 日期 | 教程 | 讲什么 |
 |---|---|---|
+| 2027-01-02 | [Grok 5 Beta 全面上手指南：1.8T 循环架构、榜单真相、API 参数与 6 大避坑](https://qivico.com/blog/grok-5-beta) | SpaceXSI（原 xAI）刚刚发布的 Grok 5 Beta 核心技术升级、权威独立榜单上的真实强弱项，以及 Beta 名单申请、Grok Build CL |
 | 2026-12-31 | [Qwen-Image-3.5 上手指南：百轮连续编辑不崩、10 图融合与原生透明出图全流程](https://qivico.com/blog/qwen-image-35) | 阿里最新发布的 Qwen-Image-3.5 生图编辑一体模型核心能力、权威榜单实绩，以及网页免费试玩、API 接入参数与连续多轮修图的完整避坑流程。 |
 | 2026-12-29 | [全网刷屏的「土豆姐」和 pstack 到底是什么？Cursor / Claude Code 告别 AI 垃圾代码上手指南](https://qivico.com/blog/cursor-pstack-poteto) | 最近在 X 上刷屏的「土豆姐」是谁、她开源的 cursor/plugins/pstack 到底是干嘛的，以及如何在 Cursor 和 Claude Code 里 |
 | 2026-12-29 | [Codex 手机做 iOS 应用实操指南：免装 Xcode，浏览器与 iPhone 实时预览试玩](https://qivico.com/blog/codex-ios-preview) | OpenAI 刚刚开放的 Codex Cloud iPhone / iPad 应用实时预览能力、适用套餐与 SwiftUI 能力边界，以及不用配置 Xcode  |
